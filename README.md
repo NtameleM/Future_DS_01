@@ -1,6 +1,6 @@
 # Future_DS_01
 Data Science Task 01_ Future Interns 
-ask : Business Sales Perfomance Dashboard 
+Task : Business Sales Perfomance Dashboard 
 Data: Online Retail from Kaggle 
 
 Project Overview 
